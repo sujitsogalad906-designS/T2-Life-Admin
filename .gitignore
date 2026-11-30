@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*_backup*
+*_before_*
+
+# Uploaded documents and test files
+backend/uploads/
+backend/test-document.*
+test-document.*
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Environment and editor
+.DS_Store
+.vscode/
+.idea/
+*.log
