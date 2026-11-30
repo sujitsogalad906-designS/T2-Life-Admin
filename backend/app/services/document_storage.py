@@ -12,10 +12,7 @@ def storage_is_configured():
 
 def _headers():
     key = current_app.config["SUPABASE_SERVICE_ROLE_KEY"]
-    return {
-        "apikey": key,
-        "Authorization": f"Bearer {key}",
-    }
+    return {"apikey": key}
 
 
 def _object_url(key):
